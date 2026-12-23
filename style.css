@@ -1,0 +1,12 @@
+h1{
+	text-align: center;
+	text-decoration: underline;
+	color: blue;
+}
+.card{
+	display: flex;
+	gap: 20px;
+}
+.card{
+	display: grid;
+}
